@@ -1,0 +1,86 @@
+export const PROJECTS_DATA = {
+  eyebrow: '06 / Featured Projects',
+  title: 'Engineering & Digital Products',
+  description:
+    'Selected AI systems and live web platforms engineered for real-world usability, performance, and business presentation.',
+  filters: ['All', 'AI & ML', 'Live Websites'],
+  featured: {
+    id: 'ai-sign-gesture-recognition',
+    title: 'AI Sign Gesture Recognition System',
+    category: 'AI & ML',
+    status: 'Completed',
+    statusTone: 'success',
+    description:
+      'AI-powered hand gesture recognition and translation into text and audio. Built with real-time recognition for Hello, I Love You, No, Thank You, and Yes using MobileNetV2 classification, prediction smoothing, confidence thresholding, and text-to-speech output.',
+    tech: ['Python', 'TensorFlow', 'Keras', 'MobileNetV2', 'MediaPipe', 'OpenCV'],
+    gestures: ['Hello', 'I Love You', 'No', 'Thank You', 'Yes'],
+    url: null,
+  },
+  items: [
+    {
+      id: 'ascelstack-website',
+      title: 'AscelStack Website',
+      category: 'Live Websites',
+      status: 'Completed · Live Website',
+      statusTone: 'electric',
+      description:
+        'Company website and digital presence for AscelStack, presenting technology, website development, and business management solutions.',
+      tech: ['Web Architecture', 'UI/UX Design', 'Client Experience'],
+      url: 'https://ascelstack.com',
+      domain: 'ascelstack.com',
+      accent: 'blue',
+    },
+    {
+      id: 'cct-cafe-website',
+      title: 'CCT Cafe Website',
+      category: 'Live Websites',
+      status: 'Completed · Live Website',
+      statusTone: 'electric',
+      description:
+        'Dedicated restaurant and café web presence designed for CCT cafés and restaurants.',
+      tech: ['Web Development', 'Responsive UI', 'Hospitality'],
+      url: 'https://cct.ascelstack.com',
+      domain: 'cct.ascelstack.com',
+      accent: 'cyan',
+    },
+    {
+      id: 'virtux-gaming-hub-website',
+      title: 'VIRTUX Gaming Hub Website',
+      category: 'Live Websites',
+      status: 'Completed · Live Website',
+      statusTone: 'electric',
+      description:
+        'Digital web platform for VIRTUX Gaming Hub, showcasing PC, PS5, VR gaming, food services, and tournament offerings.',
+      tech: ['Web Development', 'Interactive UI', 'Brand Experience'],
+      url: 'https://virtuxgaminghub.com',
+      domain: 'virtuxgaminghub.com',
+      accent: 'violet',
+    },
+    {
+      id: 'ascelcafe-website',
+      title: 'AscelCafe Website',
+      category: 'Live Websites',
+      status: 'Completed · Live Website',
+      statusTone: 'electric',
+      description:
+        'Modern hospitality website project crafted for digital menu presentation and customer engagement.',
+      tech: ['Web Design', 'Frontend UI', 'Hospitality'],
+      url: 'https://ascelcafe.com',
+      domain: 'ascelcafe.com',
+      accent: 'blue',
+    },
+    {
+      id: 'asceltable',
+      title: 'AscelTable',
+      category: 'Live Websites',
+      status: 'Live Website',
+      statusTone: 'neutral',
+      description:
+        'Live web product and digital platform included in the AscelStack ecosystem.',
+      tech: ['Web Platform', 'UI Architecture', 'Live Deployment'],
+      url: 'https://asceltable.com',
+      domain: 'asceltable.com',
+      accent: 'violet',
+    },
+  ],
+}
